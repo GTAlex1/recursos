@@ -40,6 +40,10 @@
     "name": "waguri.png"
   },
   {
+    "path": "m/Animes/Hajime No Ippo/Chico/ippo-makunouchi.png",
+    "name": "ippo-makunouchi.png"
+  },
+  {
     "path": "m/Animes/Los siete pecados capitales/Chica/elizabeth.png",
     "name": "elizabeth.png"
   },
@@ -74,10 +78,6 @@
   {
     "path": "m/Animes/Haikyuu!/Chico/nishinoya.png",
     "name": "nishinoya.png"
-  },
-  {
-    "path": "m/Hajime No Ippo/Chico/ippo-makunouchi.png",
-    "name": "ippo-makunouchi.png"
   },
   {
     "path": "m/Juegos/Valorant/Chica/neon.png",
