@@ -1,27 +1,27 @@
 [
   {
-    "path": "m/Animes/Haikyuu!/Chico/nishinoya.png",
-    "name": "nishinoya.png"
-  },
-  {
-    "path": "m/Animes/Haikyuu!/Chica/kenma.png",
-    "name": "kenma.png"
+    "path": "m/Animes/Pokemon/Chica/charmander.png",
+    "name": "charmander.png"
   },
   {
     "path": "m/Animes/Pokemon/Chico/squirtle.png",
     "name": "squirtle.png"
   },
   {
-    "path": "m/Animes/Pokemon/Chico/dragonite.png",
-    "name": "dragonite.png"
-  },
-  {
     "path": "m/Animes/Pokemon/Chico/umbreon.png",
     "name": "umbreon.png"
   },
   {
-    "path": "m/Animes/Pokemon/Chica/charmander.png",
-    "name": "charmander.png"
+    "path": "m/Animes/Pokemon/Chico/dragonite.png",
+    "name": "dragonite.png"
+  },
+  {
+    "path": "m/Animes/Los diarios de la boticaria/Chica/maomao.png",
+    "name": "maomao.png"
+  },
+  {
+    "path": "m/Animes/Los diarios de la boticaria/Chico/jinshi.png",
+    "name": "jinshi.png"
   },
   {
     "path": "m/Animes/Solo Leveling/Chica/sung.png",
@@ -32,12 +32,20 @@
     "name": "jinwoo.png"
   },
   {
-    "path": "m/Animes/Los diarios de la boticaria/Chico/jinshi.png",
-    "name": "jinshi.png"
+    "path": "m/Animes/La nobleza de las flores/Chica/rintaro.png",
+    "name": "rintaro.png"
   },
   {
-    "path": "m/Animes/Los diarios de la boticaria/Chica/maomao.png",
-    "name": "maomao.png"
+    "path": "m/Animes/La nobleza de las flores/Chica/waguri.png",
+    "name": "waguri.png"
+  },
+  {
+    "path": "m/Animes/Los siete pecados capitales/Chica/elizabeth.png",
+    "name": "elizabeth.png"
+  },
+  {
+    "path": "m/Animes/Los siete pecados capitales/Chico/meliodas.png",
+    "name": "meliodas.png"
   },
   {
     "path": "m/Animes/Darling in the FranXX/Chica/hiro.png",
@@ -56,36 +64,28 @@
     "name": "kirito.png"
   },
   {
-    "path": "m/Animes/Los siete pecados capitales/Chico/meliodas.png",
-    "name": "meliodas.png"
-  },
-  {
-    "path": "m/Animes/Los siete pecados capitales/Chica/elizabeth.png",
-    "name": "elizabeth.png"
-  },
-  {
     "path": "m/Animes/Jujutsu Kaisen/Chico/gojo.png",
     "name": "gojo.png"
   },
   {
-    "path": "m/Animes/La nobleza de las flores/Chica/waguri.png",
-    "name": "waguri.png"
+    "path": "m/Animes/Haikyuu!/Chica/kenma.png",
+    "name": "kenma.png"
   },
   {
-    "path": "m/Animes/La nobleza de las flores/Chica/rintaro.png",
-    "name": "rintaro.png"
+    "path": "m/Animes/Haikyuu!/Chico/nishinoya.png",
+    "name": "nishinoya.png"
   },
   {
-    "path": "m/Juegos/Minecraft/Chico/creeper.png",
-    "name": "creeper.png"
-  },
-  {
-    "path": "m/Juegos/Valorant/Chico/omen.png",
-    "name": "omen.png"
+    "path": "m/Hajime No Ippo/Chico/ippo-makunouchi.png",
+    "name": "ippo-makunouchi.png"
   },
   {
     "path": "m/Juegos/Valorant/Chica/neon.png",
     "name": "neon.png"
+  },
+  {
+    "path": "m/Juegos/Valorant/Chico/omen.png",
+    "name": "omen.png"
   },
   {
     "path": "m/Juegos/Project Sekai/Chica/ena.png",
@@ -94,6 +94,10 @@
   {
     "path": "m/Juegos/Project Sekai/Chica/mizuki.png",
     "name": "mizuki.png"
+  },
+  {
+    "path": "m/Juegos/Minecraft/Chico/creeper.png",
+    "name": "creeper.png"
   },
   {
     "path": "m/Juegos/Limbus Company/Chica/donquijote.png",
