@@ -160,7 +160,8 @@ async function initCatalog() {
         });
 
         // Renderizado jerárquico
-        for (const [mainCat, subCats] of Object.entries(tree)) {
+        const categories = Object.entries(tree).sort(([a], [b]) => Number(b === 'OCs') - Number(a === 'OCs'));
+        for (const [mainCat, subCats] of categories) {
             const mainTitle = document.createElement('h1');
             mainTitle.className = 'main-category-title';
             mainTitle.style.cssText = 'font-size: 2rem; color: #fff; margin-top: 2rem; border-bottom: 2px solid var(--accent-amber, #ff9900); padding-bottom: 0.3rem;';
@@ -168,7 +169,7 @@ async function initCatalog() {
             catalogContainer.appendChild(mainTitle);
 
             for (const [subCat, files] of Object.entries(subCats)) {
-                renderSubCategoryGroup(subCat, files);
+                renderSubCategoryGroup(subCat, files, mainCat === 'OCs' && subCat === 'Variados');
             }
         }
 
@@ -183,12 +184,12 @@ async function initCatalog() {
     }
 }
 
-function renderSubCategoryGroup(subCategoryName, imageFiles) {
+function renderSubCategoryGroup(subCategoryName, imageFiles, hideSubTitle = false) {
     const subTitle = document.createElement('h3');
     subTitle.className = 'sub-category-title';
     subTitle.style.cssText = 'font-size: 1.3rem; color: var(--accent-amber, #ff9900); margin: 1.5rem 0 0.8rem 0.5rem;';
     subTitle.textContent = subCategoryName;
-    catalogContainer.appendChild(subTitle);
+    if (!hideSubTitle) catalogContainer.appendChild(subTitle);
 
     const grid = document.createElement('div');
     grid.className = 'skins-grid';
